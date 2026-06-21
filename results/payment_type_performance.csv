@@ -1,0 +1,6 @@
+﻿payment_type;number_of_payments;total_payment_value;average_payment_value
+credit_card;76795;12542084.19;163.319020
+boleto;19784;2869361.27;145.034435
+voucher;5775;379436.87;65.703354
+debit_card;1529;217989.79;142.570170
+not_defined;3;0.00;0.000000
